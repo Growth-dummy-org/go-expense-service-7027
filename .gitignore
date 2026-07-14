@@ -1,0 +1,4 @@
+/bin/
+*.exe
+expense
+.DS_Store
